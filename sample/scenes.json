@@ -1,0 +1,46 @@
+{
+  "duration": 78.92,
+  "scenes": [
+    {"start": 0.00, "end": 1.95, "visual": "globe_spin", "bg": "space", "badge": "WHAT IF?", "color": "gold"},
+    {"start": 1.95, "end": 3.75, "visual": "globe_pause", "bg": "alert", "badge": "STOP: 1 SEC", "color": "red"},
+    {"start": 3.75, "end": 6.15, "visual": "stick_react", "bg": "sky", "badge": "NO STOP!", "color": "red", "shocked": true},
+    {"start": 6.15, "end": 9.10, "visual": "stick_fly", "bg": "sky", "badge": "FIGHTER JET SPEED", "color": "gold"},
+    {"start": 9.10, "end": 13.95, "visual": "stat_flash", "bg": "teal", "big_text": "REAL PHYSICS", "sub_text": "Hypothetical Scenario", "color": "green"},
+    {"start": 13.95, "end": 21.53, "visual": "stat_flash", "bg": "space", "big_text": "1,670 km/h", "sub_text": "Equator Eastward", "color": "gold"},
+    {"start": 21.53, "end": 26.36, "visual": "stat_flash", "bg": "teal", "big_text": "1,450 km/h", "sub_text": "India Latitude", "color": "cyan"},
+    {"start": 26.36, "end": 33.48, "visual": "globe_spin", "bg": "sky", "badge": "ALL MOVING TOGETHER", "color": "green"},
+    {"start": 33.48, "end": 37.22, "visual": "stat_flash", "bg": "alert", "big_text": "BRAKE!", "sub_text": "Emergency Stop", "color": "red"},
+    {"start": 37.22, "end": 49.78, "visual": "stick_fly", "bg": "storm", "badge": "INERTIA: EAST!", "color": "cyan"},
+    {"start": 49.78, "end": 54.10, "visual": "stat_flash", "bg": "storm", "big_text": "1,600+", "sub_text": "km/h Winds", "color": "gold"},
+    {"start": 54.10, "end": 59.27, "visual": "tsunami", "bg": "ocean", "badge": "GIANT TSUNAMIS", "color": "cyan"},
+    {"start": 59.27, "end": 60.85, "visual": "globe_pause", "bg": "alert", "badge": "WORST PART?", "color": "red"},
+    {"start": 60.85, "end": 69.84, "visual": "reverse_jolt", "bg": "alert", "badge": "REVERSE JOLT!", "color": "red"},
+    {"start": 69.84, "end": 78.92, "visual": "globe_spin", "bg": "space", "badge": "SAFE BECAUSE IT SPINS", "color": "green"}
+  ],
+  "bgm": [
+    {"start": 0.0, "end": 33.48, "mood": "curiosity"},
+    {"start": 33.48, "end": 69.84, "mood": "tension"},
+    {"start": 69.84, "end": 78.92, "mood": "calm"}
+  ],
+  "sfx": [
+    {"t": 0.00, "name": "riser", "gain": 0.50},
+    {"t": 1.95, "name": "record_stop", "gain": 1.00},
+    {"t": 1.98, "name": "sub_boom", "gain": 0.90},
+    {"t": 3.70, "name": "whoosh", "gain": 0.65},
+    {"t": 6.15, "name": "jet_flyby", "gain": 0.95},
+    {"t": 9.10, "name": "ding", "gain": 0.70},
+    {"t": 13.95, "name": "whoosh", "gain": 0.55},
+    {"t": 17.60, "name": "ding", "gain": 0.72},
+    {"t": 21.53, "name": "pop", "gain": 0.65},
+    {"t": 33.48, "name": "brake_screech", "gain": 0.95},
+    {"t": 33.50, "name": "sub_boom", "gain": 1.15},
+    {"t": 37.22, "name": "whoosh", "gain": 0.85},
+    {"t": 43.22, "name": "wind_bed", "gain": 0.72},
+    {"t": 49.78, "name": "debris_crack", "gain": 0.80},
+    {"t": 54.10, "name": "tsunami", "gain": 0.92},
+    {"t": 59.27, "name": "heartbeat", "gain": 0.95},
+    {"t": 60.85, "name": "sub_boom", "gain": 1.25},
+    {"t": 60.88, "name": "whoosh_reverse", "gain": 1.00},
+    {"t": 69.84, "name": "cosmic_chime", "gain": 0.85}
+  ]
+}
