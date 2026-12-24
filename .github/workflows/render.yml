@@ -88,7 +88,7 @@ jobs:
         env:
           VOICE_URL: ${{ inputs.voice_url }}
         run: |
-          gdown --fuzzy "$VOICE_URL" --output voice.mp3
+          gdown "$VOICE_URL" --output voice.mp3
 
           if [ ! -s voice.mp3 ]; then
             echo "Voice-over download failed or file is empty."
